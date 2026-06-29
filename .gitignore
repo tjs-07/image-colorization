@@ -1,0 +1,25 @@
+# Python virtual environment
+backend/venv/
+
+# Datasets
+backend/dataset/
+backend/dataset_coco/
+
+# Generated files
+backend/outputs/
+backend/uploads/
+
+# Node modules
+frontend/node_modules/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
+
+backend/Models/colorization_release_v2.caffemodel
+backend/Models/colorized_output.avi
+backend/Models/tempCodeRunnerFile.py
